@@ -1,0 +1,208 @@
+body {
+  background-color: #E9E3DF;
+}
+
+.home {
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: white;
+  position: relative;
+  transition: background-image 1s ease-in-out;
+}
+
+.home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.title {
+  font-size: 28px;
+  color: royalblue;
+  font-weight: 600;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+}
+
+/* Navbar */
+.navbar-custom {
+  background: rgba(10, 42, 67, 0.35) !important;
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  z-index: 2;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  z-index: 2;
+}
+
+.site-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--marine-white);
+  text-shadow: 0 2px 12px rgba(10, 42, 67, 0.55);
+  letter-spacing: 0.6px;
+}
+
+.site-desc {
+  font-size: 1.5rem;
+  margin: 20px 0;
+  color: #e6f0fb;
+  text-shadow: 0 1px 8px rgba(10, 42, 67, 0.45);
+}
+
+/* Theme variables */
+:root {
+  --marine-dark: #465C88;      /* deep navy */
+  --marine-blue: #0f5e9c;      /* ocean blue */
+  --marine-teal: #FF7A30;      /* orange accent */
+  --marine-sand: #e9e3df;      /* soft background */
+  --marine-white: #f7f9fc;     /* clean white */
+}
+
+/* Section wrapper */
+.marine-news-section {
+  background: linear-gradient(180deg, var(--marine-sand) 0%, #ffffff 100%);
+  padding: 40px 0;
+}
+
+/* Card base */
+.news-card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--marine-white);
+  box-shadow: 0 10px 24px rgba(10, 42, 67, 0.12);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+  position: relative;
+  height: 100%;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(10, 42, 67, 0.18);
+}
+
+/* Image area */
+.news-card .card-img-top,
+.news-card img {
+  height: 220px;
+  object-fit: cover;
+  background: linear-gradient(135deg, #465C88, #8192b3);
+  border-bottom: 1px solid rgba(15, 94, 156, 0.15);
+}
+
+/* Content area */
+.news-card .card-body {
+  padding: 16px 18px;
+}
+
+.news-card .card-title {
+  color: var(--marine-dark);
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.8em;
+}
+
+.news-card .card-text {
+  color: #4a5665;
+  line-height: 1.55;
+  margin-bottom: 14px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 4.5em;
+}
+
+/* Date footer */
+.news-card .card-footer {
+  background: #f0f4f7;
+  border-top: 1px dashed rgba(15, 94, 156, 0.25);
+  color: #6c7a89;
+  padding: 10px 20px;
+}
+
+.card-footer .text-muted {
+  font-size: 0.8rem;
+  color: #7b8a99 !important;
+}
+
+/* Action button */
+.news-card .btn-primary {
+  background-color: navy;   /* اللون الأساسي كحلي */
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 10px 14px;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 128, 0.25);
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.news-card .btn-primary:hover {
+  background-color: orange; /* عند المرور يتحول لأورانج */
+  box-shadow: 0 6px 15px rgba(255, 165, 0, 0.35);
+  transform: scale(1.03);
+}
+
+/* Badge for category */
+.news-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--marine-blue);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  box-shadow: 0 6px 12px rgba(15, 94, 156, 0.25);
+}
+
+/* Ribbon for “New” */
+.ribbon-new {
+  position: absolute;
+  top: 0;
+  right: -44px;
+  background: var(--marine-teal);
+  color: #fff;
+  padding: 8px 56px;
+  transform: rotate(45deg);
+  font-size: 12px;
+  box-shadow: 0 8px 18px rgba(31, 162, 166, 0.25);
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .news-card img,
+  .news-card .card-img-top {
+    height: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .news-card {
+    border-radius: 14px;
+  }
+  .news-card .card-body {
+    padding: 14px;
+  }
+  .news-card img,
+  .news-card .card-img-top {
+    height: 180px;
+  }
+}

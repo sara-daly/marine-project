@@ -1,0 +1,90 @@
+/* AdminNavbar.css */
+.admin-navbar {
+  display: flex;
+  justify-content:space-between;
+  height: 80px;
+  width: 100%;
+}
+.imglogo{
+  width: 70px;
+  height: 70px;
+}
+.logo{
+  width: 8%;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.word2 {
+  width: 32%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.word2 span {
+  font-size: 22px;
+  color: #ffff;
+  font-weight: bold;
+  letter-spacing: 2px;
+  animation: colorChange 0.7s forwards;
+  transition: color 0.2s ease;
+}
+@keyframes colorChange {
+  from {
+    color: #ffff;
+  }
+  to {
+    color: var(--rose);
+  }
+}
+.word2 span:nth-child(1) {
+  animation-delay: 0s;
+}
+.word2 span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.word2 span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+.word2 span:nth-child(4) {
+  animation-delay: 0.6s;
+}
+.word2 span:nth-child(5) {
+  animation-delay: 0.8s;
+}
+.word2 span:nth-child(6) {
+  animation-delay: 1s;
+}
+.word2 span:nth-child(7) {
+  animation-delay: 1.2s;
+}
+.word2 span:nth-child(8) {
+  animation-delay: 1.4s;
+}
+.nav-link {
+  text-decoration: none;
+  color:var(--rose);
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  font-size: 20px;
+}
+
+.nav-link:hover {
+  background-color: #e9ecef;
+}
+
+.nav-link.active {
+  background-color: #007bff;
+  color: white;
+}
+.link{
+  width: 60%;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}

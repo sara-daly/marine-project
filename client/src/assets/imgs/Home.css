@@ -1,0 +1,29 @@
+.home {
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+  position: relative;
+  transition: background-image 1s ease-in-out;
+}
+
+/* Navbar custom */
+.navbar-custom {
+  border-bottom: 1px solid white;
+  background: transparent !important;
+}
+
+/* Hero Section */
+.hero {
+  margin-top: 20%;
+}
+
+.site-title {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.site-desc {
+  font-size: 1.5rem;
+  margin: 20px 0;
+}

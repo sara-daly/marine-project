@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&display=swap');
+
+body {
+  font-family: 'Noto Sans Arabic', sans-serif; /* للنصوص */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'El Messiri', sans-serif; /* للعناوين */
+
+ 
+}
+h1, h2, h3, h4, h6 {
+  font-family: 'El Messiri', sans-serif; /* للعناوين */
+  color: #465C88!important;
+}

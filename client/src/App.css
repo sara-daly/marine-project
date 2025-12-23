@@ -1,0 +1,28 @@
+:root{
+  --greydark:#483f47;
+  --greylight:#f2f4f3;
+  --bluelight:#b9c7d4;
+  --rose:#e95a61;
+  --bs-heading-color: rgb(70, 92, 136);
+}
+*{
+  padding : 0;
+  margin : 0;
+  box-sizing: border-box ;
+}
+.header{
+  background-color: var(--greydark);
+}
+body{
+  background-color:var(--greylight);
+}
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sky+Bold&display=swap');
+
+body {
+  font-family: 'Cairo', sans-serif;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Sky Bold', sans-serif;
+}
